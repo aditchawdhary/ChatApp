@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+*/node_modules/
+
+# React build
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
